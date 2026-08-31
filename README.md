@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @abcg-code
 - 👀 I’m interested in Python coding and Blender add-ons
-- 🌱 I’m currently learning Python and Google API
+- 🌱 I’m currently building python add-ons for Blender
 
 <!---
 abcg-code/abcg-code is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
